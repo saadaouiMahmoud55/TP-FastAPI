@@ -8,3 +8,7 @@ __pycache__/
 env/
 build/
 dist/
+.env
+.env.example
+.idea/
+advanced_python_tps.egg-info/
